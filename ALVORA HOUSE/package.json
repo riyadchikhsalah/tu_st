@@ -1,0 +1,22 @@
+{
+  "name": "alvora-house",
+  "version": "1.0.0",
+  "description": "ALVORA House - Luxury E-Commerce Web Application (Furniture, Women's Fashion, Girls' Dresses)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js",
+    "build": "node build.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "luxury",
+    "algeria",
+    "furniture",
+    "fashion",
+    "whatsapp-order"
+  ],
+  "author": "ALVORA House",
+  "license": "MIT"
+}
+

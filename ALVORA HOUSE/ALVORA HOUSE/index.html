@@ -1,0 +1,856 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALVORA House | دار ألڤورا - أثاث فاخر، أزياء نسائية، وفساتين بنات</title>
+  <meta name="description" content="متجر ألڤورا هاوس الفاخر للأثاث الراقي، الأزياء النسائية الهوت كوتور، وفساتين الأميرات الصغيرات. توصيل لكافة ولايات الجزائر الـ 58 مع الدفع عند الاستلام وتأكيد الطلب الفوري عبر الواتساب." />
+  
+  <!-- Favicon & Open Graph -->
+  <link rel="icon" type="image/jpeg" href="img/photo_43_2026-11-29_18-22-35.jpg" />
+  <meta property="og:title" content="ALVORA House | دار ألڤورا - أثاث فاخر، أزياء نسائية، وفساتين بنات" />
+  <meta property="og:description" content="متجر ألڤورا هاوس الفاخر للأثاث الراقي، الأزياء النسائية الهوت كوتور، وفساتين الأميرات الصغيرات. توصيل لكافة ولايات الجزائر الـ 58 مع الدفع عند الاستلام وتأكيد الطلب الفوري عبر الواتساب." />
+  <meta property="og:image" content="img/photo_43_2026-11-29_18-22-35.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#032b20" />
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Top Luxury Announcement Bar -->
+  <div class="top-announcement-bar">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div class="announcement-text">
+        <i class="fa-solid fa-crown"></i>
+        <span>تشكيلة كوليكشن 2026 الحصرية • توصيل سريع لكافة ولايات الجزائر الـ 58 • دفع عند الاستلام</span>
+      </div>
+      <div class="top-bar-contact">
+        <a href="https://wa.me/213776679431" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp text-gold"></i>
+          <span>خدمة الزبائن VIP: 0776 67 94 31</span>
+        </a>
+        <a href="#showroom">
+          <i class="fa-solid fa-location-dot text-gold"></i>
+          <span>الجزائر العاصمة (حيدرة)</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Luxury Navigation Bar -->
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-inner">
+        
+        <!-- Mobile Menu Toggle -->
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- Brand Logo & Name -->
+        <a href="#" class="brand-identity">
+          <img src="img/photo_43_2026-11-29_18-22-35.jpg" alt="ALVORA House Logo" class="brand-logo-img" />
+          <div class="brand-name-box">
+            <span class="brand-name-en">ALVORA HOUSE</span>
+            <span class="brand-tagline-ar">أزياء راقية • أثاث فاخر • ديكور</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav>
+          <ul class="nav-links" id="navLinks">
+            <li class="nav-link-item active"><a href="#home">الرئيسية</a></li>
+            <li class="nav-link-item"><a href="#collections">المجموعات</a></li>
+            <li class="nav-link-item"><a href="#furniture">الأثاث الفاخر</a></li>
+            <li class="nav-link-item"><a href="#women">الأزياء النسائية</a></li>
+            <li class="nav-link-item"><a href="#girls">فساتين البنات</a></li>
+            <li class="nav-link-item"><a href="#reviews">آراء زبائننا</a></li>
+            <li class="nav-link-item"><a href="#faq">الأسئلة الشائعة</a></li>
+          </ul>
+        </nav>
+
+        <!-- Search Bar -->
+        <div class="search-bar-wrapper" id="searchBarContainer">
+          <input type="text" id="navSearchInput" class="search-bar-input" placeholder="ابحث عن صالون، فستان، طاولة..." />
+          <i class="fa-solid fa-magnifying-glass search-bar-icon"></i>
+        </div>
+
+        <!-- Header Action Icons -->
+        <div class="header-actions">
+          <!-- Mobile Search Toggle Button -->
+          <button type="button" class="action-icon-btn mobile-search-btn" id="searchToggleBtn" title="بحث سريع" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+
+          <!-- Wishlist Button -->
+          <button type="button" class="action-icon-btn" id="navWishlistBtn" title="قائمة الأمنيات" aria-label="Wishlist">
+            <i class="fa-regular fa-heart"></i>
+            <span class="action-badge" id="navWishlistCount" style="display:none;">0</span>
+          </button>
+
+          <!-- Cart Button -->
+          <button type="button" class="action-icon-btn" id="navCartBtn" title="حقيبة التسوق" aria-label="Cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="action-badge" id="navCartCount" style="display:none;">0</span>
+          </button>
+
+          <!-- WhatsApp VIP Hotline -->
+          <a href="https://wa.me/213776679431" target="_blank" rel="noopener" class="nav-vip-btn">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>طلب عبر الواتساب</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Slider Section -->
+  <section class="hero-section" id="home">
+    <div class="hero-slider-container">
+
+      <!-- Slide 1: Luxury Furniture -->
+      <div class="hero-slide active">
+        <img src="img/photo_20_2026-11-29_18-22-35.jpg" alt="صالونات ملكية زمردية" class="hero-slide-bg" />
+        <div class="hero-slide-overlay"></div>
+        <div class="container hero-slide-content">
+          <span class="hero-tag"><i class="fa-solid fa-gem"></i> كوليكشن الأثاث الملكي 2026</span>
+          <h1 class="hero-slide-title">طقم صالون إميرالد رويال<br />فخامة تفوق التوقعات</h1>
+          <p class="hero-slide-desc">مخمل إيطالي ناعم بتطريز كابتونيه يدوي وأخشاب زان صلبة تضفي على صالونك هيبة القصور الملكية. صمم خصيصاً لأصحاب الذوق الرفيع.</p>
+          <div class="hero-actions-group">
+            <button type="button" class="hero-btn-primary hero-cta-order ripple" data-product-id="prod-furn-1">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>اطلب الآن مباشرة (توصيل فوري)</span>
+            </button>
+            <a href="#furniture" class="hero-btn-secondary">
+              <i class="fa-solid fa-couch"></i>
+              <span>استكشف تشكيلة الصالونات</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2: Women's Haute Couture -->
+      <div class="hero-slide">
+        <img src="img/photo_2_2026-11-11_19-50-16.jpg" alt="فساتين سهرة ملكية" class="hero-slide-bg" />
+        <div class="hero-slide-overlay"></div>
+        <div class="container hero-slide-content">
+          <span class="hero-tag"><i class="fa-solid fa-crown"></i> هوت كوتور أزياء السهرة</span>
+          <h2 class="hero-slide-title">إطلالة ساحرة تليق بأميرات السهرة</h2>
+          <p class="hero-slide-desc">فساتين سهرة وأطقم مخملية فاخرة بقصات هوت كوتور تبرز جمالك ورقتك في أفخم المناسبات وحفلات الزفاف الراقية.</p>
+          <div class="hero-actions-group">
+            <button type="button" class="hero-btn-primary hero-cta-order ripple" data-product-id="prod-wom-1">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>اطلبي فستانك الآن</span>
+            </button>
+            <a href="#women" class="hero-btn-secondary">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <span>عرض الأزياء النسائية</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3: Girls' Princess Dresses -->
+      <div class="hero-slide">
+        <img src="img/photo_1_2026-11-11_19-50-16.jpg" alt="فساتين بنات للأميرات" class="hero-slide-bg" />
+        <div class="hero-slide-overlay"></div>
+        <div class="container hero-slide-content">
+          <span class="hero-tag"><i class="fa-solid fa-sparkles"></i> تشكيلة الأميرات الصغيرات</span>
+          <h2 class="hero-slide-title">أناقة كلاسيكية لأميرتك المدللة</h2>
+          <p class="hero-slide-desc">فساتين أرستقراطية بياقات كشكش لؤلؤية وطيات بليسيه بألوان راقية، تجعل طفلتك محط كل الأنظار في الأعياد والأفراح.</p>
+          <div class="hero-actions-group">
+            <button type="button" class="hero-btn-primary hero-cta-order ripple" data-product-id="prod-girl-1">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>اطلبي لأميرتك الآن</span>
+            </button>
+            <a href="#girls" class="hero-btn-secondary">
+              <i class="fa-solid fa-heart"></i>
+              <span>استكشفي فساتين البنات</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Slider Arrows -->
+    <button type="button" class="hero-nav-arrow hero-arrow-prev" id="heroPrevBtn" aria-label="Previous slide">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+    <button type="button" class="hero-nav-arrow hero-arrow-next" id="heroNextBtn" aria-label="Next slide">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <!-- Slider Navigation Dots -->
+    <div class="hero-dots-container" id="heroDots"></div>
+  </section>
+
+  <!-- Value Propositions / Features Strip -->
+  <section class="features-strip">
+    <div class="container">
+      <div class="features-grid">
+        
+        <div class="feature-box">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-truck-ramp-box"></i>
+          </div>
+          <div class="feature-content">
+            <h4>توصيل لكافة الـ 58 ولاية</h4>
+            <p>شحن سريع إلى باب منزلك أو أقرب مركز توصيل خلال 24 - 48 ساعة</p>
+          </div>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-hand-holding-dollar"></i>
+          </div>
+          <div class="feature-content">
+            <h4>الدفع عند الاستلام (COD)</h4>
+            <p>لا تدفع أي دينار حتى تستلم وتفحص طلبيتك براحة واطمئنان تام</p>
+          </div>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-medal"></i>
+          </div>
+          <div class="feature-content">
+            <h4>جودة ملكية وأقمشة مستوردة</h4>
+            <p>أخشاب زان طبيعية، مخمل إيطالي، وكريب إسباني بأعلى معايير الإتقان</p>
+          </div>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-box">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <div class="feature-content">
+            <h4>خدمة عملاء VIP فورية</h4>
+            <p>متابعة شخصية لطلبك واستشارات المقاسات والتفصيل عبر الواتساب</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections Showcase & Filtering -->
+  <section class="category-filter-section" id="collections">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="section-pretitle">The Luxury Catalog</span>
+        <h2 class="section-title">تشكيلة ألڤورا هاوس الحصرية</h2>
+        <p class="section-subtitle">تصفح أرقى قطع الأثاث المنزلي والأزياء النسائية وفساتين الأميرات الصغيرات، مع إمكانية الطلب المباشر عبر الواتساب</p>
+        <div class="section-divider">
+          <span></span>
+          <i class="fa-solid fa-gem"></i>
+          <span></span>
+        </div>
+      </div>
+
+      <!-- Main Category Tabs -->
+      <div class="category-tabs-wrapper">
+        <button type="button" class="category-tab active" data-category="all">
+          <i class="fa-solid fa-border-all"></i>
+          <span>جميع المجموعات</span>
+        </button>
+        <button type="button" class="category-tab" data-category="furniture" id="tabFurniture">
+          <i class="fa-solid fa-couch"></i>
+          <span>أثاث فاخر وديكور</span>
+        </button>
+        <button type="button" class="category-tab" data-category="women" id="tabWomen">
+          <i class="fa-solid fa-crown"></i>
+          <span>أزياء نسائية راقية</span>
+        </button>
+        <button type="button" class="category-tab" data-category="girls" id="tabGirls">
+          <i class="fa-solid fa-heart"></i>
+          <span>فساتين بنات للأميرات</span>
+        </button>
+      </div>
+
+      <!-- Subcategory Chips (Dynamic based on selected category) -->
+      <div class="subcat-chips-row" id="subCategoryFilter" style="display:none;"></div>
+
+      <!-- Filter Controls Toolbar -->
+      <div class="filter-toolbar">
+        <div class="results-count-badge" id="productResultsCount">
+          جاري تحميل المنتجات...
+        </div>
+
+        <div class="toolbar-controls">
+          <!-- Price Range Slider -->
+          <div class="price-filter-box">
+            <span>الحد الأقصى للسعر:</span>
+            <input type="range" id="priceRangeSlider" class="price-slider" min="5000" max="250000" step="5000" value="250000" />
+            <strong id="priceRangeDisplay">250,000 د.ج</strong>
+          </div>
+
+          <!-- Sort Select -->
+          <div class="sort-select-box">
+            <span>ترتيب حسب:</span>
+            <select id="sortSelect" class="custom-select">
+              <option value="featured">المميزة والجديدة</option>
+              <option value="price-asc">السعر: من الأقل إلى الأعلى</option>
+              <option value="price-desc">السعر: من الأعلى إلى الأقل</option>
+              <option value="rating">الأعلى تقييماً</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dynamic Products Grid -->
+      <div class="products-grid" id="productsGrid">
+        <!-- Rendered dynamically by JavaScript -->
+      </div>
+
+      <!-- Empty State -->
+      <div class="empty-state-box" id="productsEmptyState" style="display:none;">
+        <i class="fa-regular fa-folder-open"></i>
+        <h3>لم يتم العثور على منتجات مطابقة للبحث</h3>
+        <p>يرجى تعديل خيارات الفلترة أو مسح كلمة البحث لتصفح التشكيلة الكاملة.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Featured Spotlight Section: The Royal Emerald Living Suite -->
+  <section class="spotlight-section" style="padding: 4.5rem 0; background: linear-gradient(135deg, #032b20 0%, #064e3b 100%); color: #fff; position: relative; overflow: hidden;">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: center;" class="spotlight-grid">
+        
+        <div>
+          <span style="color: var(--color-gold-primary); font-size: 0.88rem; font-weight: 700; letter-spacing: 2px;">✦ THE EMERALD SIGNATURE ✦</span>
+          <h2 style="font-family: var(--font-arabic-heading); font-size: 2.8rem; line-height: 1.25; margin: 0.8rem 0 1.2rem; color: #fff;">
+            طقم صالون إميرالد الملكي<br /><span style="color: var(--color-gold-light);">رمز الأناقة الخالدة لبيتك</span>
+          </h2>
+          <p style="font-size: 1.05rem; line-height: 1.8; color: #d0ded7; margin-bottom: 2rem;">
+            صُمم ليكون النجم الساطع في غرفة معيشتك. يجمع بين فخامة المخمل الزمردي الإيطالي المعتق ولمسات خشب الزان الموشحة بالذهب. يأتيك مع ضمان كامل لمدة 5 سنوات، وإمكانية تعديل المقاسات لتناسب أبعاد منزلك بالسنتمتر.
+          </p>
+
+          <div style="display: flex; gap: 2rem; margin-bottom: 2.5rem; flex-wrap: wrap;">
+            <div>
+              <div style="font-size: 1.8rem; font-weight: 800; color: var(--color-gold-primary);">100%</div>
+              <div style="font-size: 0.85rem; color: #b5c7bf;">خشب زان طبيعي معالج</div>
+            </div>
+            <div>
+              <div style="font-size: 1.8rem; font-weight: 800; color: var(--color-gold-primary);">5 سنوات</div>
+              <div style="font-size: 0.85rem; color: #b5c7bf;">ضمان شامل على الهيكل</div>
+            </div>
+            <div>
+              <div style="font-size: 1.8rem; font-weight: 800; color: var(--color-gold-primary);">58 ولاية</div>
+              <div style="font-size: 0.85rem; color: #b5c7bf;">شحن وتوصيل آمن</div>
+            </div>
+          </div>
+
+          <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+            <button type="button" class="btn-order-now ripple" data-id="prod-furn-1" style="padding: 1rem 2rem; font-size: 1.1rem;">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>اطلب الطقم الآن (135,000 د.ج)</span>
+            </button>
+            <a href="https://wa.me/213776679431?text=مرحباً،%20أرغب%20في%20استشارة%20حول%20تفصيل%20طقم%20صالون%20إميرالد%20الملكي" target="_blank" rel="noopener" class="hero-btn-secondary">
+              <i class="fa-solid fa-ruler-combined"></i>
+              <span>طلب مقاس خاص للصالون</span>
+            </a>
+          </div>
+        </div>
+
+        <div style="position: relative;">
+          <div style="border: 2px solid var(--color-gold-primary); border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.5);">
+            <img src="img/photo_20_2026-11-29_18-22-35.jpg" alt="طقم صالون إميرالد رويال" style="width: 100%; height: auto; display: block;" />
+          </div>
+          <div style="position: absolute; bottom: -20px; right: -20px; width: 140px; height: 140px; border-radius: 50%; overflow: hidden; border: 3px solid var(--color-gold-primary); box-shadow: var(--shadow-gold);">
+            <img src="img/photo_31_2026-11-29_18-22-35.jpg" alt="فوتوي إميرالد" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="section-pretitle">Verified Reviews</span>
+        <h2 class="section-title">ماذا يقول زبائننا في مختلف الولايات؟</h2>
+        <p class="section-subtitle">شهادات حقيقية من عملائنا الكرام بعد استلامهم وتجربتهم لمنتجات دار ألڤورا</p>
+        <div class="section-divider">
+          <span></span>
+          <i class="fa-solid fa-star"></i>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="reviews-grid" id="reviewsContainer">
+        <!-- Rendered dynamically -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="section-pretitle">Frequently Asked Questions</span>
+        <h2 class="section-title">الأسئلة الأكثر شيوعاً</h2>
+        <p class="section-subtitle">كل ما تود معرفته عن طريقة الطلب، الشحن لـ 58 ولاية، والدفع عند الاستلام</p>
+        <div class="section-divider">
+          <span></span>
+          <i class="fa-solid fa-circle-question"></i>
+          <span></span>
+        </div>
+      </div>
+
+      <div class="faq-list" id="faqContainer">
+        <!-- Rendered dynamically -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Luxury Footer -->
+  <footer class="site-footer" id="showroom">
+    <div class="footer-decor-glow"></div>
+    <div class="container">
+      
+      <div class="footer-top-grid">
+        
+        <!-- Brand Info -->
+        <div class="footer-brand-box">
+          <div class="footer-logo-row">
+            <img src="img/photo_43_2026-11-29_18-22-35.jpg" alt="ALVORA House Emblem" class="footer-logo-img" />
+            <div>
+              <h3 class="footer-brand-title">ALVORA HOUSE</h3>
+              <span style="font-size: 0.8rem; color: var(--color-gold-primary); font-weight: 600;">FASHION • HOME • DECOR</span>
+            </div>
+          </div>
+          <p class="footer-brand-desc">
+            دار ألڤورا هاوس - وجهتكم الرائدة للأناقة الاستثنائية. نجمع بين عراقة صناعة الأثاث الراقي، وأحدث صيحات الهوت كوتور النسائي، وفساتين الأميرات الصغيرات بأرقى الخامات العالمية.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="footer-social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="footer-social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener" class="footer-social-btn" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://wa.me/213776679431" target="_blank" rel="noopener" class="footer-social-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-col-title">أقسام المتجر</h4>
+          <ul class="footer-links-list">
+            <li><a href="#furniture"><i class="fa-solid fa-angle-left"></i> أطقم الصالونات الملكية</a></li>
+            <li><a href="#furniture"><i class="fa-solid fa-angle-left"></i> طاولات القهوة والخشب الطبيعي</a></li>
+            <li><a href="#furniture"><i class="fa-solid fa-angle-left"></i> طاولات السرير المودرن</a></li>
+            <li><a href="#women"><i class="fa-solid fa-angle-left"></i> فساتين السهرة والهوت كوتور</a></li>
+            <li><a href="#women"><i class="fa-solid fa-angle-left"></i> أطقم الاستقبال المخملية</a></li>
+            <li><a href="#girls"><i class="fa-solid fa-angle-left"></i> فساتين البنات للأميرات</a></li>
+          </ul>
+        </div>
+
+        <!-- Customer Service -->
+        <div>
+          <h4 class="footer-col-title">خدمة الزبائن</h4>
+          <ul class="footer-links-list">
+            <li><a href="#faq"><i class="fa-solid fa-angle-left"></i> كيفية الطلب عبر الواتساب</a></li>
+            <li><a href="#faq"><i class="fa-solid fa-angle-left"></i> مدة وأسعار التوصيل (58 ولاية)</a></li>
+            <li><a href="#faq"><i class="fa-solid fa-angle-left"></i> الدفع عند الاستلام (COD)</a></li>
+            <li><a href="#faq"><i class="fa-solid fa-angle-left"></i> تفصيل الصالونات حسب الطلب</a></li>
+            <li><a href="#faq"><i class="fa-solid fa-angle-left"></i> سياسة الاستبدال والضمان</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Showroom -->
+        <div>
+          <h4 class="footer-col-title">معلومات التواصل</h4>
+          <div class="footer-contact-items">
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>صالة العرض الرئيسية:</strong>
+                <div>Boulevard Sidi Yahia, Hydra, Alger</div>
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-brands fa-whatsapp"></i>
+              <div>
+                <strong>الواتساب المباشر للطلبات:</strong>
+                <div><a href="https://wa.me/213776679431" style="color:var(--color-gold-light); font-weight:700;">+213 776 67 94 31</a></div>
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <strong>البريد الإلكتروني:</strong>
+                <div>contact@alvorahouse.com</div>
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-clock"></i>
+              <div>
+                <strong>ساعات العمل:</strong>
+                <div>السبت - الخميس: 10:00 ص - 8:30 م</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div>
+          جميع الحقوق محفوظة © 2026 <strong>ALVORA House</strong>. صُمم بأعلى معايير الفخامة والتميز.
+        </div>
+        <div class="footer-payment-badges">
+          <span class="payment-badge"><i class="fa-solid fa-hand-holding-dollar"></i> الدفع عند الاستلام (Cash on Delivery)</span>
+          <span class="payment-badge"><i class="fa-solid fa-shield-check"></i> شحن مضمون لـ 58 ولاية</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       INTERACTIVE SLIDE-OVER CHECKOUT DRAWER (CRITICAL CORE REQUIREMENT)
+       ========================================================================== -->
+  <div class="drawer-backdrop" id="checkoutBackdrop"></div>
+  
+  <aside class="checkout-drawer" id="checkoutDrawer" aria-label="Slide-over checkout drawer" role="dialog" aria-modal="true">
+    
+    <!-- Drawer Header -->
+    <div class="drawer-header">
+      <div class="drawer-header-title">
+        <i class="fa-brands fa-whatsapp"></i>
+        <div>
+          <h3>إتمام الطلبية الفورية</h3>
+          <span style="font-size: 0.78rem; color: var(--color-gold-light);">تأكيد سريع ومباشر عبر الواتساب</span>
+        </div>
+      </div>
+      <button type="button" class="close-drawer-btn" id="closeCheckoutBtn" aria-label="Close checkout drawer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Drawer Body -->
+    <div class="drawer-body">
+      
+      <!-- Selected Product Preview Card -->
+      <div id="checkoutItemPreview">
+        <!-- Rendered by JavaScript -->
+      </div>
+
+      <!-- Free Shipping Notice Banner -->
+      <div id="freeShippingNotice">
+        <!-- Rendered by JavaScript -->
+      </div>
+
+      <!-- Customer Checkout Form -->
+      <form id="checkoutForm" novalidate>
+        
+        <div class="checkout-form-section-title">
+          <i class="fa-solid fa-user-pen"></i>
+          <span>بيانات الزبون وعنوان التوصيل</span>
+        </div>
+
+        <!-- 1. First Name & 2. Last Name -->
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="orderFirstName" class="form-label">
+              <span>الإسم</span>
+              <span class="required-star">*</span>
+            </label>
+            <input type="text" id="orderFirstName" class="form-input" placeholder="مثال: ياسمين" required autocomplete="given-name" />
+          </div>
+
+          <div class="form-group">
+            <label for="orderLastName" class="form-label">
+              <span>اللقب</span>
+              <span class="required-star">*</span>
+            </label>
+            <input type="text" id="orderLastName" class="form-input" placeholder="مثال: بن علي" required autocomplete="family-name" />
+          </div>
+        </div>
+
+        <!-- 3. Phone Number -->
+        <div class="form-group">
+          <label for="orderPhone" class="form-label">
+            <span>رقم الهاتف</span>
+            <span class="required-star">*</span>
+          </label>
+          <input type="tel" id="orderPhone" class="form-input" placeholder="مثال: 0770 12 34 56" dir="ltr" style="text-align: right;" required autocomplete="tel" />
+          <span class="input-hint">سيتصل بك مندوب التوصيل لتأكيد موعد التسليم</span>
+        </div>
+
+        <!-- 4. State/Province (الولاية) - Complete 58 Algerian Wilayas -->
+        <div class="form-group">
+          <label for="orderWilaya" class="form-label">
+            <span>الولاية (Province / Wilaya)</span>
+            <span class="required-star">*</span>
+          </label>
+          <select id="orderWilaya" class="form-select" required>
+            <!-- 58 Wilayas populated dynamically by JavaScript -->
+          </select>
+        </div>
+
+        <!-- 5. House Address & Neighborhood (عنوان البيت والحي) -->
+        <div class="form-group">
+          <label for="orderAddress" class="form-label">
+            <span>عنوان البيت والحي بالتفصيل</span>
+            <span class="required-star">*</span>
+          </label>
+          <textarea id="orderAddress" class="form-textarea" rows="2" placeholder="مثال: حي النور، عمارة ب، شقة رقم 14، قرب مسجد القدس" required></textarea>
+        </div>
+
+        <!-- 6. Delivery Type (طريقة التوصيل) Selector -->
+        <div class="form-group">
+          <label class="form-label">
+            <span>طريقة التوصيل المفضلة</span>
+            <span class="required-star">*</span>
+          </label>
+          <div class="delivery-options-grid">
+            
+            <label class="delivery-radio-card">
+              <input type="radio" name="deliveryType" value="home" checked />
+              <div class="delivery-card-inner">
+                <div class="delivery-card-title">
+                  <i class="fa-solid fa-house-chimney"></i>
+                  <span>توصيل إلى البيت</span>
+                </div>
+                <p class="delivery-card-desc">استلام مريح حتى باب منزلك مع فحص الطلبية قبل الدفع</p>
+              </div>
+            </label>
+
+            <label class="delivery-radio-card">
+              <input type="radio" name="deliveryType" value="desk" />
+              <div class="delivery-card-inner">
+                <div class="delivery-card-title">
+                  <i class="fa-solid fa-building-circle-check"></i>
+                  <span>أقرب مركز توصيل</span>
+                </div>
+                <p class="delivery-card-desc">الاستلام من مكتب التوصيل في ولايتك (Stop Desk) بسعر مخفض</p>
+              </div>
+            </label>
+
+          </div>
+        </div>
+
+        <!-- Additional Notes (Optional) -->
+        <div class="form-group">
+          <label for="orderNotes" class="form-label">
+            <span>ملاحظات إضافية أو مقاسات خاصة (اختياري)</span>
+          </label>
+          <input type="text" id="orderNotes" class="form-input" placeholder="مثال: يرجى الاتصال بعد الساعة الثانية ظهراً" />
+        </div>
+
+        <!-- Live Pricing Breakdown -->
+        <div class="pricing-breakdown-card">
+          <div class="breakdown-row">
+            <span>قيمة المنتجات:</span>
+            <strong id="checkoutSubtotal">0 د.ج</strong>
+          </div>
+          <div class="breakdown-row">
+            <span>تكلفة التوصيل:</span>
+            <strong id="checkoutShipping">450 د.ج</strong>
+          </div>
+          <div class="breakdown-row total-row">
+            <span>المجموع الإجمالي الواجب دفعه:</span>
+            <span class="total-amount" id="checkoutTotal">0 د.ج</span>
+          </div>
+        </div>
+
+      </form>
+
+    </div>
+
+    <!-- Drawer Footer -->
+    <div class="drawer-footer">
+      <button type="button" class="btn-confirm-order ripple" id="confirmOrderBtn">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>تأكيد الطلبية (Confirm Order)</span>
+      </button>
+
+      <div class="drawer-security-notice">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>دفع آمن 100% عند الاستلام • سيتم تحويلك فوراً للواتساب لتأكيد الشحن</span>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- ==========================================================================
+       PRODUCT QUICK-VIEW MODAL
+       ========================================================================== -->
+  <div class="modal-backdrop" id="quickViewBackdrop"></div>
+  
+  <div class="luxury-modal" id="quickViewModal" role="dialog" aria-modal="true" aria-label="Quick View Product Modal">
+    <div class="modal-header">
+      <span class="modal-title">معاينة تفاصيل القطعة الفاخرة</span>
+      <button type="button" class="modal-close-btn" id="closeQuickViewBtn" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="modal-body" id="quickViewContent">
+      <!-- Populated dynamically by JavaScript -->
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       SLIDE-OVER CART DRAWER
+       ========================================================================== -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <div class="drawer-header-title">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <h3>حقيبة التسوق الخاصة بك</h3>
+      </div>
+      <button type="button" class="close-drawer-btn" id="closeCartBtn" aria-label="Close cart">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="drawer-body" style="padding: 1rem;">
+      <div id="cartItemsList">
+        <!-- Rendered by JavaScript -->
+      </div>
+
+      <div id="cartEmptyState" class="empty-state-box" style="display:none; padding: 3rem 1rem;">
+        <i class="fa-solid fa-bag-shopping" style="font-size: 2.8rem; color: var(--color-gold-dark);"></i>
+        <h4>حقيبة التسوق فارغة حالياً</h4>
+        <p style="font-size: 0.88rem; color: var(--color-text-muted);">استمتع بتصفح التشكيلة الفاخرة وأضف قطعك المفضلة.</p>
+      </div>
+    </div>
+
+    <div class="drawer-footer" id="cartDrawerFooter">
+      <div class="breakdown-row total-row" style="margin-bottom: 0.5rem;">
+        <span>المجموع الإجمالي:</span>
+        <span class="total-amount" id="cartDrawerTotal">0 د.ج</span>
+      </div>
+      <button type="button" class="btn-confirm-order ripple" id="cartCheckoutBtn">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>طلب كافة المنتجات عبر الواتساب</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       SLIDE-OVER WISHLIST DRAWER
+       ========================================================================== -->
+  <div class="drawer-backdrop" id="wishlistBackdrop"></div>
+  
+  <aside class="wishlist-drawer" id="wishlistDrawer" role="dialog" aria-modal="true" aria-label="Wishlist">
+    <div class="drawer-header">
+      <div class="drawer-header-title">
+        <i class="fa-solid fa-heart" style="color: #e11d48;"></i>
+        <h3>قائمة أمنياتي المفضلة</h3>
+      </div>
+      <button type="button" class="close-drawer-btn" id="closeWishlistBtn" aria-label="Close wishlist">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="drawer-body" style="padding: 1rem;">
+      <div id="wishlistItemsList">
+        <!-- Rendered by JavaScript -->
+      </div>
+
+      <div id="wishlistEmptyState" class="empty-state-box" style="display:none; padding: 3rem 1rem;">
+        <i class="fa-regular fa-heart" style="font-size: 2.8rem; color: var(--color-gold-dark);"></i>
+        <h4>لم تحفظ أي منتجات بعد</h4>
+        <p style="font-size: 0.88rem; color: var(--color-text-muted);">اضغط على رمز القلب عند أي قطعة لإضافتها هنا والرجوع إليها لاحقاً.</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       ORDER SUCCESS CELEBRATION MODAL
+       ========================================================================== -->
+  <div class="modal-backdrop" id="orderSuccessBackdrop"></div>
+  
+  <div class="luxury-modal" id="orderSuccessModal" style="width: 540px;" role="dialog" aria-modal="true">
+    <div class="confetti-wrapper" id="confettiContainer"></div>
+    <div class="modal-header">
+      <span class="modal-title">تهانينا على اختيارك الرفيع!</span>
+      <button type="button" class="modal-close-btn" id="closeOrderSuccessBtn">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="modal-body">
+      <div class="order-success-card">
+        <div class="success-icon-wrap">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <h3 class="success-title">تم تسجيل طلبيتك بنجاح!</h3>
+        <p class="success-subtitle">تم إعداد تفاصيل طلبيتك وتوجيهها مباشرة إلى مستشار المبيعات VIP عبر الواتساب لتأكيد الشحن الفوري.</p>
+
+        <div class="success-receipt-box">
+          <div class="receipt-ref-row">
+            <span>الرقم المرجعي للطلبية:</span>
+            <span class="ref-code-badge" id="successOrderRef">ALV-2026-XXXX</span>
+          </div>
+          <div class="breakdown-row">
+            <span>الاسم:</span>
+            <strong id="successCustomerName">---</strong>
+          </div>
+          <div class="breakdown-row">
+            <span>رقم الهاتف:</span>
+            <strong id="successCustomerPhone" dir="ltr">---</strong>
+          </div>
+          <div class="breakdown-row">
+            <span>الولاية:</span>
+            <strong id="successCustomerWilaya">---</strong>
+          </div>
+          <div class="breakdown-row total-row">
+            <span>المجموع الإجمالي الواجب دفعه:</span>
+            <strong class="total-amount" id="successOrderTotal">0 د.ج</strong>
+          </div>
+        </div>
+
+        <div class="success-actions-row">
+          <a href="#" target="_blank" rel="noopener" class="btn-open-wa-again" id="successWhatsAppBtn">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>إعادة فتح محادثة الواتساب</span>
+          </a>
+          <button type="button" class="hero-btn-secondary" style="color:var(--color-emerald-deep); border-color:var(--color-emerald-primary);" onclick="document.getElementById('orderSuccessModal').classList.remove('active'); document.getElementById('orderSuccessBackdrop').classList.remove('active'); document.body.classList.remove('modal-open');">
+            <span>متابعة التسوق في دار ألڤورا</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FLOATING VIP WHATSAPP BUTTON
+       ========================================================================== -->
+  <div class="floating-vip-contact">
+    <a href="https://wa.me/213776679431" target="_blank" rel="noopener" class="floating-wa-btn" id="floatingWhatsApp" title="تواصل مباشر عبر الواتساب" aria-label="WhatsApp Contact">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <div class="floating-label-tooltip">
+      <span>مستشار ألڤورا VIP متصل الآن</span>
+    </div>
+  </div>
+
+  <!-- Toast Notifications Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Application Script (Zero CORS restrictions, works offline and on web servers) -->
+  <script src="js/bundle.js"></script>
+
+</body>
+</html>
